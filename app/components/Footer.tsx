@@ -16,7 +16,7 @@ export default function Footer() {
               <Film className="h-4 w-4" />
             </div>
             <span className="text-lg font-black tracking-wider uppercase bg-gradient-to-r from-[var(--color-cinema-red)] to-[var(--color-cinema-red)] bg-clip-text text-transparent">
-              CineStream
+              MovieNest
             </span>
           </div>
           <p className="text-xs text-[var(--color-foreground)] leading-relaxed">
@@ -62,7 +62,7 @@ export default function Footer() {
 
       <div className="max-w-7xl mx-auto border-t border-[var(--color-foreground)]/15 mt-8 pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-[10px] text-[var(--color-foreground)]">
         <p className="text-center sm:text-left">
-          &copy; {new Date().getFullYear()} CineStream Catalog. Built with Next.js & Tailwind CSS.
+          &copy; {new Date().getFullYear()} MovieNest Catalog. Built with Next.js & Tailwind CSS.
         </p>
         <p className="max-w-md text-center sm:text-right leading-normal">
           This product uses the TMDB API but is not endorsed or certified by TMDB. 

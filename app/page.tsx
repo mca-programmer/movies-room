@@ -144,13 +144,13 @@ export default function Home() {
               window.scrollTo({ top: 0, behavior: "smooth" });
             }}
             className="flex items-center gap-2 sm:gap-2.5 hover:opacity-80 transition-opacity outline-none focus-visible:ring-2 focus-visible:ring-[var(--color-cinema-red)] rounded-xl"
-            aria-label="CineStream Home"
+            aria-label="MovieNest Home"
           >
             <div className="flex h-8 w-8 sm:h-9 sm:w-9 items-center justify-center rounded-xl bg-[var(--color-cinema-red)] text-white shadow-lg shadow-[var(--color-cinema-red)]/25 shrink-0">
               <Film className="h-4 w-4" />
             </div>
             <span className="text-xl font-extrabold tracking-wider uppercase bg-gradient-to-r from-[var(--color-cinema-red)] to-amber-500 bg-clip-text text-transparent hidden sm:inline-block">
-              CineStream
+              MovieNest
             </span>
           </button>
 

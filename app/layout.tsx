@@ -14,7 +14,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "CineStream - Explore Global Cinema",
+  title: "MovieNest - Explore Global Cinema",
   description: "Browse trending, high-definition global movies with details, trailers, and ratings.",
 };
 

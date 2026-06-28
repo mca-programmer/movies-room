@@ -92,7 +92,7 @@ export default function SettingsModal() {
             <div className="rounded-xl border border-[var(--color-foreground)]/10 bg-[var(--color-foreground)]/5 p-4 space-y-2">
               <div className="flex gap-2 font-bold items-center text-[var(--color-foreground)]">
                 <Info className="h-4 w-4 text-[var(--color-cinema-red)]" />
-                <span className="text-sm">About CineStream</span>
+                <span className="text-sm">About MovieNest</span>
               </div>
               <p className="text-xs leading-relaxed text-[var(--color-foreground)]/80">
                 A premium catalog of global cinema offering a beautiful, immersive experience for discovering your next favorite movie.
